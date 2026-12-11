@@ -56,13 +56,6 @@
     "enabled": true
   },
   {
-    "id": "incibe_cert",
-    "name": "INCIBE-CERT (España)",
-    "url": "https://www.incibe.es/feed/avisos-seguridad/all",
-    "category": "Avisos en Español",
-    "enabled": true
-  },
-  {
     "id": "b1nary0",
     "name": "B1nary0",
     "url": "https://www.b1nary0.com.ar/?feed=rss",
@@ -80,6 +73,13 @@
     "id": "muyseguridad",
     "name": "MuySeguridad",
     "url": "https://www.muyseguridad.net/feed",
+    "category": "Seguridad",
+    "enabled": true
+  },
+  {
+    "id": "incibe_vulnerabi",
+    "name": "Incibe Vulnerabilidades",
+    "url": "https://www.incibe.es/feed/vulnerabilities",
     "category": "Seguridad",
     "enabled": true
   }
